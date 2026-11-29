@@ -1,16 +1,16 @@
 {
-  "asof": "2026-11-27T16:26:20-05:00",
+  "asof": "2026-11-29T16:24:11-05:00",
   "account": "agentic",
   "tip": "ba+bb+bc+be+bg+bh+bi+bj",
-  "note": "Tip be: fills[].pnl from RH get_pnl_trade_history matched on symbol+side+qty+ts; buys/unknown remain null; company_url omitted. Tip bb: combined invested_pct=(equity_value+crypto_value)/equity. Tip bc: auto_grok=Grok, joint=Deep Seek, agentic=AI WWIII. Fri 16:07 slot Site data House/pilot refresh (~16:25 ET, day after Thanksgiving, NYSE early close); RH regular-session last quotes (early-close print); RH index quotes (Fri early close vs Wed close); no new fills (day realized $0); small joint TER qty 0.180697->0.180789 not listed as a fill; KEEP cashflow on house.",
-  "equity": 576.57,
-  "equity_value": 572.78,
+  "note": "Tip be: fills[].pnl from RH get_pnl_trade_history matched on symbol+side+qty+ts; buys/unknown remain null; company_url omitted. Tip bb: combined invested_pct=(equity_value+crypto_value)/equity. Tip bc: auto_grok=Grok, joint=Deep Seek, agentic=AI WWIII. Sun 16:07 slot Site data House/pilot refresh (~16:20 ET, weekend); equities/indexes reuse Fri 4 PM last / early-close prints; live Sun crypto marks; no new fills (day realized $0); KEEP cashflow on house.",
+  "equity": 573.62,
+  "equity_value": 569.68,
   "crypto_value": 0.0,
-  "cash": 3.79,
+  "cash": 3.94,
   "buying_power": 3.79,
   "pending_deposits": 0,
   "open_orders": 0,
-  "invested_pct": 99.34,
+  "invested_pct": 99.31,
   "names": [
     {
       "symbol": "VIST",
@@ -242,15 +242,15 @@
     }
   ],
   "asset_mix": {
-    "equity": 572.78,
+    "equity": 569.68,
     "crypto": 0.0,
     "options": 0.0,
-    "cash": 3.79
+    "cash": 3.94
   },
   "realized_pnl": {
     "day": 0.0,
     "week": 0.0,
-    "month": -41.02
+    "month": -23.28
   },
   "unrealized_pnl": -32.8677,
   "slots": 19,

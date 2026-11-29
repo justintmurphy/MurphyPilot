@@ -1,25 +1,25 @@
 {
-  "asof": "2026-11-27T16:26:20-05:00",
+  "asof": "2026-11-29T16:24:11-05:00",
   "tip": "ba+bb+bc+be+bg+bh+bi+bj",
-  "note": "Fri 16:07 slot Site data House/pilot refresh (~16:25 ET, day after Thanksgiving, NYSE early close). live RH portfolios + positions + quotes (names use regular-session last / early-close print) + live crypto marks/positions. Live Fri early-close marks vs Wed close (Thu holiday). realized from RH get_realized_pnl: day=today $0 (no fills), week=trailing 7d (agentic week rolled off the 11/20 -12.51), month=RH month span. RH index quotes = Fri early close vs Wed 11-25 close. Small joint TER qty 0.180697->0.180789 (not listed as a new fill; no orders since Wed). KEEP cashflow_30d. Quiet Justin. | cashflow_30d KEPT verbatim from prior house.",
+  "note": "Sun 16:07 slot Site data House/pilot refresh (~16:20 ET, weekend). Equities and indexes reuse Fri 11/27 4 PM last / early-close prints (NYSE closed; quantities unchanged, no new fills). Crypto uses live Sun marks (BTC/XRP). Cash from live RH portfolios (unchanged vs Sat: agentic cash 3.94, auto_grok 3.66, joint 6.60, individual 0). realized carried from Sat (no weekend fills; day=$0). Account totals: equity_value = qty * Fri last; crypto_value = qty * live mark; total = equity+crypto+cash (not weekend equity marks). KEEP cashflow_30d. Quiet Justin. | cashflow_30d KEPT verbatim from prior house.",
   "accounts": {
     "individual": {
       "id": "individual",
       "label": "Individual",
       "suffix": "8723",
-      "source": "live RH portfolios+positions+quotes+crypto_positions 2026-11-27 ~16:25 ET (Fri early close last; crypto live); RH index quotes Fri early close vs Wed close; KEEP cashflow_30d",
-      "asof": "2026-11-27T16:26:20-05:00",
-      "equity": 608.87,
-      "equity_value": 463.72,
-      "crypto_value": 145.14,
+      "source": "weekend: Fri 11/27 regular-session last for equities + Fri early-close index quotes vs Wed close; live Sun crypto marks/positions; live RH cash; KEEP cashflow_30d",
+      "asof": "2026-11-29T16:24:11-05:00",
+      "equity": 610.04,
+      "equity_value": 465.41,
+      "crypto_value": 144.63,
       "cash": 0.0,
       "buying_power": 0.0,
       "pending_deposits": 0.0,
       "invested_pct": 100.0,
       "open_orders": 0,
       "asset_mix": {
-        "equity": 463.72,
-        "crypto": 145.14,
+        "equity": 465.41,
+        "crypto": 144.63,
         "options": 0.0,
         "cash": 0.0
       },
@@ -71,14 +71,14 @@
           "qty": 35.556,
           "avg": 1.4062,
           "avg_cost": 1.4062,
-          "last": 0.9479,
-          "value": 33.703,
+          "last": 0.9355,
+          "value": 33.2628,
           "account": "individual",
           "asset_class": "crypto",
-          "pnl_pct": -32.59,
+          "pnl_pct": -33.47,
           "cost": 50.0,
-          "unrealized_pnl": -16.297,
-          "unrealized_pnl_pct": -32.59
+          "unrealized_pnl": -16.7372,
+          "unrealized_pnl_pct": -33.47
         },
         {
           "symbol": "BTC",
@@ -86,14 +86,14 @@
           "qty": 0.00186359,
           "avg": 81563.0,
           "avg_cost": 81563.0,
-          "last": 59807.71,
-          "value": 111.4571,
+          "last": 59761.84,
+          "value": 111.3716,
           "account": "individual",
           "asset_class": "crypto",
-          "pnl_pct": -26.67,
+          "pnl_pct": -26.73,
           "cost": 152.0,
-          "unrealized_pnl": -40.5429,
-          "unrealized_pnl_pct": -26.67
+          "unrealized_pnl": -40.6284,
+          "unrealized_pnl_pct": -26.73
         }
       ]
     },
@@ -101,10 +101,10 @@
       "id": "auto_grok",
       "label": "Grok",
       "suffix": "6577",
-      "source": "live RH portfolios+positions+quotes+crypto_positions 2026-11-27 ~16:25 ET (Fri early close last; crypto live); RH index quotes Fri early close vs Wed close; KEEP cashflow_30d",
-      "asof": "2026-11-27T16:26:20-05:00",
-      "equity": 1018.63,
-      "equity_value": 1014.97,
+      "source": "weekend: Fri 11/27 regular-session last for equities + Fri early-close index quotes vs Wed close; live Sun crypto marks/positions; live RH cash; KEEP cashflow_30d",
+      "asof": "2026-11-29T16:24:11-05:00",
+      "equity": 1018.59,
+      "equity_value": 1014.93,
       "crypto_value": 0.0,
       "cash": 3.66,
       "buying_power": 3.66,
@@ -112,7 +112,7 @@
       "invested_pct": 99.64,
       "open_orders": 0,
       "asset_mix": {
-        "equity": 1014.97,
+        "equity": 1014.93,
         "crypto": 0.0,
         "options": 0.0,
         "cash": 3.66
@@ -321,10 +321,10 @@
       "id": "joint",
       "label": "Deep Seek",
       "suffix": "4446",
-      "source": "live RH portfolios+positions+quotes+crypto_positions 2026-11-27 ~16:25 ET (Fri early close last; crypto live); RH index quotes Fri early close vs Wed close; KEEP cashflow_30d",
-      "asof": "2026-11-27T16:26:20-05:00",
-      "equity": 855.77,
-      "equity_value": 849.17,
+      "source": "weekend: Fri 11/27 regular-session last for equities + Fri early-close index quotes vs Wed close; live Sun crypto marks/positions; live RH cash; KEEP cashflow_30d",
+      "asof": "2026-11-29T16:24:11-05:00",
+      "equity": 854.69,
+      "equity_value": 848.09,
       "crypto_value": 0.0,
       "cash": 6.6,
       "buying_power": 6.6,
@@ -332,7 +332,7 @@
       "invested_pct": 99.23,
       "open_orders": 0,
       "asset_mix": {
-        "equity": 849.17,
+        "equity": 848.09,
         "crypto": 0.0,
         "options": 0.0,
         "cash": 6.6
@@ -340,7 +340,7 @@
       "realized_pnl": {
         "day": 0.0,
         "week": 0.0,
-        "month": -41.76
+        "month": 33.96
       },
       "names": [
         {
@@ -577,26 +577,26 @@
       "id": "agentic",
       "label": "AI WWIII",
       "suffix": "3794",
-      "source": "live RH portfolios+positions+quotes+crypto_positions 2026-11-27 ~16:25 ET (Fri early close last; crypto live); RH index quotes Fri early close vs Wed close; KEEP cashflow_30d",
-      "asof": "2026-11-27T16:26:20-05:00",
-      "equity": 576.57,
-      "equity_value": 572.78,
+      "source": "weekend: Fri 11/27 regular-session last for equities + Fri early-close index quotes vs Wed close; live Sun crypto marks/positions; live RH cash; KEEP cashflow_30d",
+      "asof": "2026-11-29T16:24:11-05:00",
+      "equity": 573.62,
+      "equity_value": 569.68,
       "crypto_value": 0.0,
-      "cash": 3.79,
+      "cash": 3.94,
       "buying_power": 3.79,
       "pending_deposits": 0.0,
-      "invested_pct": 99.34,
+      "invested_pct": 99.31,
       "open_orders": 0,
       "asset_mix": {
-        "equity": 572.78,
+        "equity": 569.68,
         "crypto": 0.0,
         "options": 0.0,
-        "cash": 3.79
+        "cash": 3.94
       },
       "realized_pnl": {
         "day": 0.0,
         "week": 0.0,
-        "month": -41.02
+        "month": -23.28
       },
       "names": [
         {
@@ -831,42 +831,42 @@
     }
   },
   "combined": {
-    "equity": 3059.84,
-    "equity_value": 2900.64,
-    "crypto_value": 145.14,
-    "cash": 14.05,
+    "equity": 3056.94,
+    "equity_value": 2898.11,
+    "crypto_value": 144.63,
+    "cash": 14.2,
     "books": [
       {
         "id": "individual",
         "label": "Individual",
-        "equity": 608.87
+        "equity": 610.04
       },
       {
         "id": "auto_grok",
         "label": "Grok",
-        "equity": 1018.63
+        "equity": 1018.59
       },
       {
         "id": "joint",
         "label": "Deep Seek",
-        "equity": 855.77
+        "equity": 854.69
       },
       {
         "id": "agentic",
         "label": "AI WWIII",
-        "equity": 576.57
+        "equity": 573.62
       }
     ],
     "asset_mix": {
-      "equity": 2900.64,
-      "crypto": 145.14,
+      "equity": 2898.11,
+      "crypto": 144.63,
       "options": 0.0,
-      "cash": 14.05
+      "cash": 14.2
     },
     "realized_pnl": {
       "day": 0.0,
       "week": -29.49,
-      "month": -91.58
+      "month": 1.88
     },
     "invested_pct": 99.54,
     "cashflow_30d": {

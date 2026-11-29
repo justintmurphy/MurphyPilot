@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-27T16:26:20-05:00",
+  "asof": "2026-11-29T16:24:11-05:00",
   "spx": {
     "symbol": "SPX",
     "label": "S&P",
@@ -14,5 +14,5 @@
     "prev": 26046.9,
     "pct": 2.61
   },
-  "source": "RH get_index_quotes SPX/NDX Fri early close as last + Wed 11-25 close as prev/pct; RH equity/crypto quotes (batched, last_trade_price / mark_price); crypto_positions qty+cost_bases live"
+  "source": "RH get_index_quotes SPX/NDX reused Fri early close as last + Wed 11-25 close as prev/pct (weekend, unchanged); equities reuse Fri 4 PM last; crypto live Sun mark_price + positions qty+cost_bases"
 }
